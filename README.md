@@ -63,3 +63,4 @@ Turn the tray icon on and leave it on. Then set the polling interval to two seco
 Hwmonitor Pro 1 57 is a third party utility and is not affiliated with any motherboard or processor vendor. Sensor availability and naming depend on the hardware and drivers present on each machine.
 
 <!-- m:7527173af5 -->
+
